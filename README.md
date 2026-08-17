@@ -109,6 +109,7 @@ Me apasiona construir soluciones completas: desde el diseño de la base de datos
 - **Stack:** Python · TensorFlow/Keras
 - Red neuronal convolucional para clasificación y validación de imágenes
 - Pipeline completo: preprocesamiento, entrenamiento, evaluación y métricas
+- Repositorio: [football_CNN](https://github.com/Alejo224/football_CNN)
 
 ---
 
