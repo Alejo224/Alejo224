@@ -19,7 +19,7 @@
 
 ## Sobre mí
 
-Soy estudiante de **Tecnología en Desarrollo de Software** (6.º semestre, Universidad del Valle, Colombia) con experiencia práctica desarrollando APIs REST con Java y Spring Boot, aplicaciones frontend con Angular, y despliegues con Docker.
+Soy estudiante de **Tecnología en Desarrollo de Software** (7.º semestre, Universidad del Valle, Colombia) con experiencia práctica desarrollando APIs REST con Java y Spring Boot, aplicaciones frontend con Angular, y despliegues con Docker.
 
 Me apasiona construir soluciones completas: desde el diseño de la base de datos hasta la interfaz de usuario. Actualmente busco una **práctica profesional o rol junior remoto** donde pueda aportar desde el primer día.
 
