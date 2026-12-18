@@ -19,7 +19,7 @@
 
 ## Sobre mí
 
-Soy estudiante de **Tecnología en Desarrollo de Software** (7.º semestre, Universidad del Valle, Colombia) con experiencia práctica desarrollando APIs REST con Java y Spring Boot, aplicaciones frontend con Angular, y despliegues con Docker.
+Soy estudiante de **Tecnología en Desarrollo de Software** con experiencia práctica desarrollando APIs REST con Java y Spring Boot, aplicaciones frontend con Angular, y despliegues con Docker.
 
 Me apasiona construir soluciones completas: desde el diseño de la base de datos hasta la interfaz de usuario. Actualmente busco una **práctica profesional o rol junior remoto** donde pueda aportar desde el primer día.
 
@@ -119,15 +119,3 @@ Me apasiona construir soluciones completas: desde el diseño de la base de datos
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Alejo224&theme=transparent&hide_border=true&locale=es&short_numbers=true" alt="GitHub Streak" /></a>
 </div>
 
----
-
-## Contacto
-
-<div align="center">
-
-📧 johantorresalejo224@gmail.com
-&nbsp;·&nbsp;
-&nbsp;·&nbsp;
-🌐 Disponible para trabajo remoto
-
-</div>
